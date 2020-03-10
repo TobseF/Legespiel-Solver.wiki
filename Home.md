@@ -8,4 +8,4 @@ This is a fork of the [keilhauer/Legespiel-Solver](https://github.com/keilhauer/
 ![puzzle-box](images/puzzle-tiles.jpg?raw=true)
 
 
-### 📗 [All Solutions PDF](files/all_original_solutions_illusion puzzle.pdf?raw=true)
+### 📗 [All Solutions PDF](files/all_original_solutions_illusion_puzzle.pdf?raw=true)
